@@ -1,0 +1,19 @@
+
+# macOS Finder metadata
+**/.DS_Store
+
+# STM32CubeIDE workspace metadata
+**/.settings/
+**/.metadata/
+
+# STM32CubeIDE build output
+**/Debug/
+**/debug/
+**/Release/
+**/release/
+*.d
+*.o
+*.obj
+*.elf
+*.map
+*.list
